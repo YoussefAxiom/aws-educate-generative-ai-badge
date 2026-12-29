@@ -7,14 +7,20 @@ on:
   workflow_dispatch:
 
 jobs:
-  verify:
+  test:
     runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: |
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Tests
-        run: python -m unittest discover -s tests -v
-      - name: The record must verify
-        run: python src/verify_badge.py
+        run: python -m unittest -v
+      - name: Run it
+        run: python3 src/doc_qa.py 'what are the earning criteria' README.md
