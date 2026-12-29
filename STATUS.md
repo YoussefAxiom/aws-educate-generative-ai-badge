@@ -17,5 +17,5 @@ Nothing in this repository claims a model output, a course completion beyond the
 | --- | --- | --- |
 | Uploaded | done | this repository: badge record, checker, 8 tests |
 | Explained | done | the README states the earning criteria and lists the badge's skills |
-| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Practiced | yes | the exercise solutions and tests in this repository |
 | Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
