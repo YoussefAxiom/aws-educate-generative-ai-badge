@@ -64,3 +64,20 @@ The hands-on work behind the subject of this badge lives in a separate repositor
 **A badge says you passed an assessment. What does that prove, and what does the repository add?**
 
 It proves an assessment was passed on a date, and nothing about whether the material stuck. The repository adds two things the badge cannot: a checker that keeps the record itself honest (every field present, a real Credly URL, a real date that is not in the future, at least three skills), and a hands-on project on the same subject in cs-course-projects, where the prompt-design and evaluation criteria are actually applied.
+
+## A second piece: answering from a document, with the source
+
+`src/doc_qa.py` is the smallest honest version of retrieval-augmented answering: split a document into passages, rank them against the question, return the best passage with a `file:line-line` citation, and refuse when nothing matches. It prints the structured prompt you would send to a model, with the retrieved passage as its context and an instruction to answer only from that context.
+
+```bash
+python3 src/doc_qa.py "what are the earning criteria" README.md
+python3 -m unittest discover -s tests -v      # 7 tests
+```
+
+Real run on this repository's own README: source `README.md:7-13`, and the passage returned is the badge table that carries the earning criteria row.
+
+Three decisions worth naming: a heading on its own is glued to the paragraph it introduces, because a label is not an answer; a term that appears in few passages counts for more than one that appears everywhere; and an unrelated question returns `not found` with the reason, instead of the nearest paragraph dressed up as an answer.
+
+## Interview question: when is RAG the right choice, and when is fine-tuning?
+
+RAG when the knowledge changes, is private, or needs a citation - the model reads the passage at question time, so updating a document updates the answer and the answer can point at its source. Fine-tuning when the gap is behaviour rather than facts: a format, a tone, a task the base model cannot follow even with the facts in front of it. Fine-tuning does not reliably teach new facts, and RAG cannot fix a model that will not follow instructions, so the question to ask first is "is the problem what it knows or what it does".
