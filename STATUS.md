@@ -10,3 +10,12 @@
 | Skill added to LinkedIn Skills | **not done here** | suggested: Generative AI, AWS, AI and ML on AWS - Foundational |
 
 Nothing in this repository claims a model output, a course completion beyond the badge itself, or any work that is not in the files.
+
+## Mastery
+
+| level | state | evidence |
+| --- | --- | --- |
+| Uploaded | done | this repository: badge record, checker, 8 tests |
+| Explained | done | the README states the earning criteria and lists the badge's skills |
+| Practiced | done | the badge was earned and the same subject has a hands-on project |
+| Mastered | **not claimed** | would need to build and evaluate a generative-AI feature on real data, not only a badge and a prompt notebook |
