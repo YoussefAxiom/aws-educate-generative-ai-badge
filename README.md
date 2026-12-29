@@ -58,3 +58,9 @@ The hands-on work behind the subject of this badge lives in a separate repositor
 لينك البادج ادعاء: "اتصدر، لفلان، في التاريخ ده، عشان كذا". سجل + فاحص بيحوّلوا الادعاء لحاجة بتفشل بصوت عالي لو اتعدلت نصها. الفاحص مابيكلمش Credly؛ السجل اتقرأ من صفحة البادج باليد، و`verified_on` بيقول امتى.
 
 الشغل العملي اللي ورا موضوع البادج موجود في ريبو تاني: [cs-course-projects/aws-educate/generative-ai](https://github.com/YoussefAxiom/cs-course-projects/tree/main/aws-educate/generative-ai) — ٦ توجيهات بمعايير تقييم ومخاطر، وورقة تقييم فاضية بقصد، لأن مفيش حاجة هناك اتشغلت على نموذج.
+
+## Interview question
+
+**A badge says you passed an assessment. What does that prove, and what does the repository add?**
+
+It proves an assessment was passed on a date, and nothing about whether the material stuck. The repository adds two things the badge cannot: a checker that keeps the record itself honest (every field present, a real Credly URL, a real date that is not in the future, at least three skills), and a hands-on project on the same subject in cs-course-projects, where the prompt-design and evaluation criteria are actually applied.
