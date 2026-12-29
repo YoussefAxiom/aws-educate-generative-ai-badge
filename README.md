@@ -1,0 +1,60 @@
+# AWS Educate Introduction to Generative AI — Training Badge
+
+The badge record for the **AWS Educate Introduction to Generative AI - Training Badge**, issued by Amazon Web Services Training and Certification on 29 December 2026, plus a small checker that keeps the record honest.
+
+**Badge (Credly):** https://www.credly.com/badges/e74a0e43-d5b0-443f-b81b-4be46c0e4282
+
+| | |
+| --- | --- |
+| Issuer | Amazon Web Services Training and Certification |
+| Issued to | Youssef Hamdy |
+| Issued on | 29 December 2026 |
+| Earning criteria | Successfully pass the AWS Educate Introduction to Generative AI assessment |
+| Skills on the badge | AI · AI and ML on AWS – Foundational · AWS Cloud · Amazon Web Services (AWS) |
+
+## What is in this repository
+
+| file | what it is |
+| --- | --- |
+| `badge/badge.json` | the badge record, read from the Credly page on 29 December 2026 |
+| `src/verify_badge.py` | checks the record: every field present, a real Credly badge URL, a real date that is not in the future, at least three skills |
+| `tests/test_verify_badge.py` | 8 tests, one broken record per rule |
+
+```bash
+python3 src/verify_badge.py     # RESULT: PASS - the record is complete ...
+python3 -m unittest discover -s tests
+```
+
+## Why a repository for a badge
+
+A badge link is a claim: "this was issued, to this person, on this date, for this". A record plus a checker turns the claim into something that fails loudly when it is edited by half. The checker does not call Credly; the record was read from the badge page by hand, and `verified_on` says when.
+
+The hands-on work behind the subject of this badge lives in a separate repository: [cs-course-projects/aws-educate/generative-ai](https://github.com/YoussefAxiom/cs-course-projects/tree/main/aws-educate/generative-ai) — six prompts with evaluation criteria and risks, and an honest empty evaluation sheet, because nothing there was run through a model.
+
+---
+
+# AWS Educate Introduction to Generative AI — بادج تدريبي
+
+سجل البادج **AWS Educate Introduction to Generative AI - Training Badge**، صادر من Amazon Web Services Training and Certification بتاريخ ٢٩ ديسمبر ٢٠٢٦، ومعه سكربت صغير بيخلّي السجل أمين.
+
+**البادج على Credly:** https://www.credly.com/badges/e74a0e43-d5b0-443f-b81b-4be46c0e4282
+
+| | |
+| --- | --- |
+| الجهة | Amazon Web Services Training and Certification |
+| صادر إلى | Youssef Hamdy |
+| تاريخ الإصدار | ٢٩ ديسمبر ٢٠٢٦ |
+| شرط الحصول | اجتياز تقييم AWS Educate Introduction to Generative AI |
+| المهارات على البادج | AI · AI and ML on AWS – Foundational · AWS Cloud · Amazon Web Services (AWS) |
+
+## الملفات
+
+- `badge/badge.json` — سجل البادج، متقرؤ من صفحة Credly يوم ٢٩ ديسمبر ٢٠٢٦.
+- `src/verify_badge.py` — بيتأكد إن كل حقل موجود، واللينك لينك بادج Credly حقيقي، والتاريخ تاريخ فعلي ومش في المستقبل، وفيه ٣ مهارات على الأقل.
+- `tests/test_verify_badge.py` — ٨ اختبارات، وكل قاعدة ليها نسخة مكسورة.
+
+## ليه ريبو لبادج
+
+لينك البادج ادعاء: "اتصدر، لفلان، في التاريخ ده، عشان كذا". سجل + فاحص بيحوّلوا الادعاء لحاجة بتفشل بصوت عالي لو اتعدلت نصها. الفاحص مابيكلمش Credly؛ السجل اتقرأ من صفحة البادج باليد، و`verified_on` بيقول امتى.
+
+الشغل العملي اللي ورا موضوع البادج موجود في ريبو تاني: [cs-course-projects/aws-educate/generative-ai](https://github.com/YoussefAxiom/cs-course-projects/tree/main/aws-educate/generative-ai) — ٦ توجيهات بمعايير تقييم ومخاطر، وورقة تقييم فاضية بقصد، لأن مفيش حاجة هناك اتشغلت على نموذج.
